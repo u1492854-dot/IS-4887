@@ -1,0 +1,7 @@
+stage,rows
+Housing source rows,40391
+ACS source rows,35425
+Candidate county-year rows,34177
+Rows with valid past and future prices,30966
+Rows with matched lagged Census geography,30966
+Usable rows before local predictor imputation,30966

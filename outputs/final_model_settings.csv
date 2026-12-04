@@ -1,0 +1,3 @@
+model,settings,features,selected_on_validation
+Linear Regression,fit_intercept=True,past_growth_pct;mortgage_change_pp;mortgage_rate;population;unemployment_pct;median_income,False
+KNN Regression,n_neighbors=15; weights=distance; p=2,past_growth_pct;mortgage_change_pp;mortgage_rate;population;unemployment_pct;median_income,True

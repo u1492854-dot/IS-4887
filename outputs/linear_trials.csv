@@ -1,0 +1,3 @@
+specification,feature_count,validation_mae
+All eight inputs,8,12.422165615559122
+Six selected inputs,6,12.395507538322278

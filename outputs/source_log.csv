@@ -1,0 +1,4 @@
+source,original_url,snapshot,loaded_on
+Zillow,https://www.zillow.com/research/data/,data/zillow_county_zhvi.csv,2026-11-19
+Census ACS,https://www.census.gov/data/developers/data-sets/acs-5year.html,data/acs_county_2011_2021.csv,2026-11-19
+FRED / Freddie Mac,https://fred.stlouisfed.org/series/MORTGAGE30US,data/mortgage30us.csv,2026-11-19
